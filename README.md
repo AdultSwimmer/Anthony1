@@ -1,5 +1,5 @@
 # Anthony1
 
-Archive index - section 1 of 3.
+These are Anthony's research files. The complete archive is available as a downloadable release asset.
 
-Continued in [Anthony2](https://github.com/AdultSwimmer/Anthony2).
+The hosted repository and release can be changed only by the owner and authorized collaborators. Downloaded copies can be edited locally.
